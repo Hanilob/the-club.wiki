@@ -1,4 +1,4 @@
-Welcome to the the-club wiki!
+Welcome to the club wiki!
 
 This is the club Wiki Home page!
 
