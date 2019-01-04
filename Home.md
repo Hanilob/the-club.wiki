@@ -8,5 +8,5 @@ yonatan.schochet@halb.org
 
 Theories:
 
-[Vanished Region on Magnumous](https://github.com/Hanilob/the-club/wiki/A-theory-on-the-Vanished-Region)
+[Vanished Region on The Evil Foe](https://github.com/Hanilob/the-club/wiki/A-theory-on-the-Vanished-Region:-The-%E2%80%9CEvil-and-powerful-foe%E2%80%9D)
 
