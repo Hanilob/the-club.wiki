@@ -6,7 +6,10 @@ This is the club Wiki Home page!
 
 yonatan.schochet@halb.org
 
+Characters:
+
+[Hanilob](https://github.com/Hanilob/the-club/wiki/Hanilob)
+
 Theories:
 
 [Vanished Region on The Evil Foe](https://github.com/Hanilob/the-club/wiki/A-theory-on-the-Vanished-Region:-The-%E2%80%9CEvil-and-powerful-foe%E2%80%9D)
-
