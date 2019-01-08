@@ -49,6 +49,6 @@ The ‘underworld’ bunnies went to the underworld, and they became the kings, 
 
 ### Interdimensional 
 
-After all of this, the Bunnies settled down. But then some random guy -named Hanilob- appeared out of a gamecave near Hanibit. Suddenly, as if things couldn’t get weirder, a villainous man appeared through another gamecave. Hanilob explained shortly who the villain is, and then Time Guy captured them.
+After all of this, the Bunnies settled down. The Vampires disappeared, planning something with the Skeleton King. But then some random guy -named Hanilob- appeared out of a gamecave near Hanibit. Suddenly, as if things couldn’t get weirder, a villainous man appeared through another gamecave. Hanilob explained shortly who the villain is, and then Time Guy captured them.
 
-Later, Hanilob and Hanibit escaped and fought Time Guy, but he escaped and banished them to another realm, Quest to the Lunch Planet. Super Bunny also meets up with them before they go through the gamecave, so he was there with them. But, even though it was the Quest to the Lunch Planet realm, there was no food -since Time Guy had destroyed it all.
+Later, Hanilob and Hanibit escaped and fought Time Guy, but he escaped and banished them to another realm, Quest to the Lunch Planet. Super Bunny also meets up with them before they go through the gamecave, so he was there with them. But, even though it was the Quest to the Lunch Planet realm, there was no food -since Time Guy had destroyed it all. Hanilob, Super Bunny, and Hanibit were stuck, and had no way of getting out.
