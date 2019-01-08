@@ -38,11 +38,15 @@ After the Vampires won the war against the bunnies, they built a new city, and t
 
 Meanwhile, 4 bunnies were hiding in a burrow. They decided that they had to do something with their new life, and they decided to each get jobs that they are good at. Hanibit made technology, Sir Hairs A Lot sold groceries (mostly carrots), Super Bunny was a miner, and Mikey made tools out of Super Bunny’s minerals. They opened stores for all of their talents.
 
-They then attacked the Vampires, because they burnt down CarrotsRus and made the carrots into bloody carrots. Super Bunny was turned into a vampire a few times, but was saved by the underworld magic that Sir Hairs A Lot and Mikey had secretly learnt.
+They then attacked the Vampires, because they burnt down CarrotsRus and made the carrots into bloody carrots. Super Bunny was turned into a vampire a few times, but was saved by the underworld magic that Sir Hairs A Lot and Mikey had secretly learnt. And Hanibit was fighting using a ‘Alexa sword’ that he designed.
 
 
 ### Allies 
 
 The New Bunny Nation was almost able to defeat the Vampires, but then a new threat emerged. The Robots started attacking the Bunnies and the Vampires, and the Vampires became allies with the Bunnies. In the end the Bunnies and Vampires were victorious, and they became friends.
 
-The ‘underworld’ bunnies went to the underworld, and they became the kings, while Hanibit made many advancements in technology, and Super Bunny was kind of in between. 
+The ‘underworld’ bunnies went to the underworld, and they became the kings, while Hanibit made many advancements in technology, and Super Bunny was kind of in between. Hanibit opened a big hotel-like thing.
+
+### Interdimensional 
+
+After all of this, the Bunnies settled down. But then some random guy -named Hanilob- appeared out of a gamecave. Suddenly, as if things couldn’t get
