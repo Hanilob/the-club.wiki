@@ -1,0 +1,1 @@
+In VGG season 1, Hunter, Hanilob, and Bob team up to stop HeroBrine and his army from destroying everything.
