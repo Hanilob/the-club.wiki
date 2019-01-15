@@ -11,9 +11,9 @@ The Old Bunny Nation was the original. It was not an empire. The bunnies of the 
 * The Wolves
 * The Turtles
 
-The Wolves were the first enemy. They were attacking a lot, but were actually pretty easy and quick to defeat.
+The [Wolves](https://github.com/Hanilob/the-club/wiki/The-wolves) were the first enemy. They were attacking a lot, but were actually pretty easy and quick to defeat.
 
-The Turtles, though, were the exact opposite. They didn’t attack so much, and took the downfall of the Old Bunny Nation to ‘defeat’ them.
+The [Turtles](https://github.com/Hanilob/the-club/wiki/The-Turtles), though, were the exact opposite. They didn’t attack so much, and took the downfall of the Old Bunny Nation to ‘defeat’ them.
 
 ### The Downfall of the Bunnies.
 
