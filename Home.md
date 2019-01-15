@@ -6,6 +6,15 @@ This is the club Wiki Home page!
 
 yonatan.schochet@halb.org
 
+## Popular Pages
+***
+
+Parts that do with the games:
+
+[What is The Club?](https://github.com/Hanilob/the-club/wiki/The-Club)
+
+[IG Games](https://github.com/Hanilob/the-club/wiki/IG-games)
+
 Characters:
 
 [Hanilob](https://github.com/Hanilob/the-club/wiki/Hanilob)
