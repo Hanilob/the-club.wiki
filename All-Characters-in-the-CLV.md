@@ -16,7 +16,7 @@
 * Wonder Woman  
 * SuperBoy 
 * Hanilob's dad
-* Agent 47
+* [Agent 47](https://github.com/Hanilob/the-club/wiki/Agent-47)
 * Jack
 * Evil Hunter
 * A cop 🚓 
