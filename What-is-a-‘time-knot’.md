@@ -1,3 +1,3 @@
-A ‘time knot’ is the effect of going through [gamecaves ](https://github.com/Hanilob/the-club/wiki/The-Club:-What%E2%80%99s-a-%E2%80%98Gamecave%3F%E2%80%99)
+A ‘time knot’ is the effect of going through [gamecaves ](https://github.com/Hanilob/the-club/wiki/The-Club:-What%E2%80%99s-a-%E2%80%98Gamecave%3F%E2%80%99) repeatedly. When you go through a gamecave for the first times, you are not used to it, and time penetrates you. But, when you go through it repeatedly, you are used to it. Due to this, the force of time ‘cripples,’ letting your skin age quickly, but you have the same strength as you already do. Your skin cripples until it’s green, some organs and bones being shown. These effects are shown on the realm police
 
 Please suggest edits @ Yonatan.schochet@halb.org
