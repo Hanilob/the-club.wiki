@@ -21,3 +21,6 @@ Theories:
 Storylines: 
 
 [The Bunny Nation ](https://github.com/Hanilob/the-club/wiki/The-Bunny-Nation)
+
+
+Other pages can be found on the side ‘pages’ bar.
