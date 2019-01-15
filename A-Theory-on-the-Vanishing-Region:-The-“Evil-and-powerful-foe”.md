@@ -1,4 +1,4 @@
-At the beginning of the story, it says that king Mikey was threatened by some kind of evil foe.  
+At the beginning of the story, _The Vanishing Region_, it says that king Mikey was threatened by some kind of evil foe.  
 
  
 
