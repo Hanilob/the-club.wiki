@@ -2,9 +2,9 @@
 ***
 
 ## VGG:
-* Bob
-* Hunter
-* Hanilob
+* [Bob](https://github.com/Hanilob/the-club/wiki/Bob-the-Robot)
+* [Hunter](https://github.com/Hanilob/the-club/wiki/Hunter)
+* [Hanilob](https://github.com/Hanilob/the-club/wiki/Hanilob)
 * The Android
 * HeroBrine 
 * The Flash
