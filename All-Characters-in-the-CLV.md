@@ -1,5 +1,11 @@
 # Here Is A list Of All Characters In The CLV (Club Line Verse):
 ***
+CONTENTS:
+
+[VGG Characters](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV#powers)
+
+[Powers](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV/_edit#powers)
+
 
 ## VGG:
 * [Bob](https://github.com/Hanilob/the-club/wiki/Bob-the-Robot)
