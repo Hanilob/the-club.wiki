@@ -12,7 +12,7 @@ CONTENTS:
 * [Hunter](https://github.com/Hanilob/the-club/wiki/Hunter)
 * [Hanilob](https://github.com/Hanilob/the-club/wiki/Hanilob)
 * [The Android](https://github.com/Hanilob/the-club/wiki/The-Android)
-* HeroBrine 
+* Herobrine 
 * The Flash
 * Mimic
 * The reverse flash
