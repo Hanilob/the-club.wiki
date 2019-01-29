@@ -2,9 +2,9 @@
 ***
 CONTENTS:
 
-[VGG Characters](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV#powers)
+[VGG Characters](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV#VGG)
 
-[Powers](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV/_edit#powers)
+[Powers](https://github.com/Hanilob/the-club/wiki/All-Characters-in-the-CLV#powers)
 
 
 ## VGG:
