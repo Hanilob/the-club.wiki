@@ -11,7 +11,7 @@ CONTENTS:
 * [Bob](https://github.com/Hanilob/the-club/wiki/Bob-the-Robot)
 * [Hunter](https://github.com/Hanilob/the-club/wiki/Hunter)
 * [Hanilob](https://github.com/Hanilob/the-club/wiki/Hanilob)
-* The Android
+* [The Android](https://github.com/Hanilob/the-club/wiki/The-Android)
 * HeroBrine 
 * The Flash
 * Mimic
