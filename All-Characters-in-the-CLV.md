@@ -26,6 +26,7 @@ CONTENTS:
 * Jack
 * Evil Hunter
 * A cop 🚓 
+* Weird Ancient Lady
 
 ## Powers: 
 * Queen Pixie 🧚‍♀️ 
