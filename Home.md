@@ -4,7 +4,7 @@ This is the club Wiki Home page!
 
 **_IF YOU HAVE ANY THINGS THAT YOU WANT TO ADD, CONTACT US AT:_**
 
-yonatan.schochet@halb.org
+yonatan.schochet@halb.org or 
 
 ## Popular Pages
 ***
