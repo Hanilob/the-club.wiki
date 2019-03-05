@@ -27,6 +27,7 @@ CONTENTS:
 * Evil Hunter
 * A cop 🚓 
 * Weird Ancient Lady
+* Era
 
 ## Powers: 
 * Queen Pixie 🧚‍♀️ 
@@ -46,5 +47,10 @@ CONTENTS:
 * The Ghost 👻 king
 * Zombie 🧟‍♀️ Yechiel
 * John
+* Era
+* Yùnù Sì Chocheet the Parasite 🦠 
+* Time Guy
+* the Death
+* the Unknown
 
 Other Characters coming Soon!
