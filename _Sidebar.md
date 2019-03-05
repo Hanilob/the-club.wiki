@@ -1,1 +1,1 @@
-CLUB WIKI: this wiki is here to explain the games of The Club.
+CLUB WIKI: this wiki is here to explain The Club.
