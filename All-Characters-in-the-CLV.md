@@ -28,6 +28,7 @@ CONTENTS:
 * A cop 🚓 
 * Weird Ancient Lady
 * Era
+* Robert Lloyd
 
 ## Powers: 
 * Queen Pixie 🧚‍♀️ 
