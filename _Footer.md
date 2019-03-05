@@ -1,1 +1,1 @@
-This is a footer
+©️ 2019 The Club ©️ 2019 Galactic Industries
