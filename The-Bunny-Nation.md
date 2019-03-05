@@ -1,4 +1,4 @@
-The Bunny Nation is one of the _nations_ from _Nations_. It composed of two parts.
+The Bunny Nation is one of the _nations_ from _[Nations](https://github.com/Hanilob/the-club/wiki/Nations)_. It composed of two parts.
 
 ## 1. The Old Bunny Nation
 
@@ -19,7 +19,7 @@ The [Turtles](https://github.com/Hanilob/the-club/wiki/The-Turtles), though, wer
 
 The Bunny Nation was the ‘big thing’ of that time. Work even started on a website! The Bunnies had double democracy, which is like a direct democracy, except there is a ‘leader’ who gets a double vote during vote sessions.
 
-As you know, no civilization lasts forever. The leader of that time, Yechiel, was told that he only had about a week until the voting for a new leader. But later that day, Yechiel turned on the Bunnies, and started a new kingdom, the Vampire Kingdom. All the bunnies joined the new Vampire King, and the Bunny Nation was overthrown by the Vampires. The Bunnies who did not join The Vampire King and stayed Bunnies, were either killed or taken as prisoners of war by the Vampires.
+As you know, no civilization lasts forever. The leader of that time, Yechiel, was told that he only had about a week until the voting for a new leader. But later that day, Yechiel turned on the Bunnies, and started a new kingdom, the [Vampire Kings](https://github.com/Hanilob/the-club/wiki/The-Vampires). All the bunnies joined the new Vampire King, and the Bunny Nation was overthrown by the Vampires. The Bunnies who did not join The Vampire King and stayed Bunnies, were either killed or taken as prisoners of war by the Vampires.
 
 Only 4 bunnies survived, and they weren’t the strongest bunnies in the burrow.
 
@@ -36,9 +36,9 @@ The Bunnies were at the bottom of the mountain, and it seemed like there was no 
 
 After the Vampires won the war against the bunnies, they built a new city, and they did trade with other nations for blood.
 
-Meanwhile, 4 bunnies were hiding in a burrow. They decided that they had to do something with their new life, and they decided to each get jobs that they are good at. Hanibit made technology, Sir Hairs A Lot sold groceries (mostly carrots), Super Bunny was a miner, and Mikey made tools out of Super Bunny’s minerals. They opened stores for all of their talents.
+Meanwhile, 4 bunnies were hiding in a burrow. They decided that they had to do something with their new life, and they decided to each get jobs that they are good at. [Hanibit](https://github.com/Hanilob/the-club/wiki/Hanibit-(O)) made technology, [Sir Hares A Lot](https://github.com/Hanilob/the-club/wiki/Sir-Hairs-A-Lot-(U)) sold groceries (mostly carrots), Super Bunny was a miner, and Good Bunny made tools out of Super Bunny’s minerals. They opened stores for all of their talents.
 
-They then attacked the Vampires, because they burnt down CarrotsRus and made the carrots into bloody carrots. Super Bunny was turned into a vampire a few times, but was saved by the underworld magic that Sir Hairs A Lot and Mikey had secretly learnt. And Hanibit was fighting using a ‘Alexa sword’ that he designed.
+They then attacked the Vampires, because they burnt down CarrotsRus and made the carrots into bloody carrots. Super Bunny was turned into a vampire a few times, but was saved by the underworld magic that Sir Hares A Lot and Good Bunny had secretly learnt. And Hanibit was fighting using a ‘Alexa sword’ that he designed.
 
 
 ### Allies 
